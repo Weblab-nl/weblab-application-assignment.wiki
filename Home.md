@@ -1,4 +1,4 @@
-Sollicitatieopdracht Weblab.nl
+# Sollicitatieopdracht Weblab.nl
 
 Onder meer door de grote hoeveelheid goede artikelen op de website komen er dagelijks veel bezoekers naar de www.theperfectwedding.nl.
 Naast goede tekstuele inhoud heeft een goed artikel ook goed beeld nodig. Veel van het beeld dat gebruikt wordt, wordt aangeleverd door trouwfotografen. Tussen deze, ondertussen erg grote collectie van foto’s, zit niet in alle gevallen geschikt beeld voor een artikel. Om dan toch geschikt beeld te kunnen gebruiken, worden er afbeeldingen van het internet gebruikt.
@@ -17,13 +17,13 @@ Het zoeken naar een afbeelding op het internet om in te voegen in een artikel, d
 
 ![](https://raw.githubusercontent.com/Weblab-nl/weblab-application-assignment/master/Example/images/downloadFormExample.png)
 
-Opdracht:
+## Opdracht:
 Implementeer de eerder beschreven gewenste downloadfunctionaliteit, zodat de redactie de afbeeldingen die ze online vindt, snel kan toevoegen aan het CMS.
 Gebruik bij het maken je implementatie geen extern PHP-framework. Het is wel toegestaan om bijvoorbeeld bij het opmaken van de gebruikersinterface Twitter Bootstrap te gebruiken.
 De in het codevoorbeeld gebruikte FileUploader klasse is bij de opdracht gevoegd, het zou fijn zijn als je bij de implementatie van de downloadfunctionaliteit een zelfde soort interface heeft als de FileUploader klasse. Misschien dat overerving van klassen je hier kan helpen.
 Waar nodig kan je natuurlijk de FileUploader klasse herschrijven. Hetzelfde geldt voor de bijgevoegde UploadException en ImageResizer klassen.
 
-Bijgevoegd:
+### Bijgevoegd:
 - readme.doc
 - uploaderExample.php
 - FileUploader.php
