@@ -1,5 +1,3 @@
-# Sollicitatieopdracht Weblab.nl
-
 Onder meer door de grote hoeveelheid goede artikelen op de website komen er dagelijks veel bezoekers naar de www.theperfectwedding.nl.
 Naast goede tekstuele inhoud heeft een goed artikel ook goed beeld nodig. Veel van het beeld dat gebruikt wordt, wordt aangeleverd door trouwfotografen. Tussen deze, ondertussen erg grote collectie van foto’s, zit niet in alle gevallen geschikt beeld voor een artikel. Om dan toch geschikt beeld te kunnen gebruiken, worden er afbeeldingen van het internet gebruikt.
 Wanneer iemand van de redactie nu een afbeelding van het internet gebruikt, downloadt diegene de afbeelding eerst naar zijn computer, om de afbeelding vervolgens weer te uploaden in het CMS, waarna de afbeelding gebruikt kan worden in een artikel.
